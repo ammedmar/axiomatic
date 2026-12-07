@@ -47,8 +47,9 @@ An \defn{isomorphism} of \mbox{cup-$i$} product structures on $A$, or simply a \
 \end{center}
 
 A \defn{(semi-)simplicial \mbox{cup-$i$} construction} is a \mbox{cup-$i$} product structure on $\cochains(X)$ for every (semi-)simplicial set $X$ that is natural with respect to (semi-)simplicial maps.
-Similarly, an \defn{isomorphism} of (semi-)simplicial \mbox{cup-$i$} constructions is a natural family of cup-$i$ isomorphisms for each such $X$.
+Similarly, an \defn{isomorphism} of (semi-)simplicial \mbox{cup-$i$} constructions is a single automorphism $\phi$ of $W$ that is a cup-$i$ isomorphism for every such $X$.
 Notice that a simplicial \mbox{cup-$i$} construction is a semi-simplicial one satisfying additional constraints, i.e., compatibility with degeneracy maps.
+Explicitly, we say that a semi-simplicial \mbox{cup-$i$} construction \defn{is simplicial} if, for every simplicial set $X$, its products on the cochains of the underlying semi-simplicial set preserve the subcomplex $\cochains(X)$ of normalized cochains, i.e., of those vanishing on degenerate simplices; a criterion in terms of codegeneracy maps is given in \cref{l:simplicial_from_semisimplicial}.
 
 \subsection{Axioms}
 
@@ -85,6 +86,15 @@ It is \defn{free} if for every $n \in \N$ and any two simplices $x$ and $x'$ in 
 \boxed{x \cup_{i} x' = 0}
 \]
 whenever $\bars{x} \neq i$ or $\bars{x'} \neq i$.
+
+\begin{remark*}
+	Both axioms are conditions on the standard simplices.
+	They imply the same conditions, with $[n]$ replaced by an arbitrary simplex $x$ and $\simplex^n$ by $X$, for every semi-simplicial set $X$ in which the faces $d_U(x)$ of each simplex $x$ are pairwise distinct, for instance an ordered simplicial complex.
+	Indeed, by naturality, the value on $x$ of a product of two faces of $x$ then agrees with the value on $[n]$ of the product of the corresponding faces of $[n]$, and the claim follows from the description of the axioms given in \cref{l:dual_axioms}.
+	When distinct faces of a simplex coincide, such a value is a sum of several values on $[n]$, and it need not vanish.
+	For example, if $X$ has a single vertex, a single edge $e$, and a $2$-simplex $x$ with $d_0(x) = d_1(x) = d_2(x) = e$, then for the Alexander--Whitney product, the $\cup_0$ product of the construction of \cref{t:existence}, we have $(e \cup_0 e)(x) = e(d_2 x) \cdot e(d_0 x) = 1$, although $e$ is a proper face of $x$.
+	This is why the axioms are stated on standard simplices.
+\end{remark*}
 
 \subsection{Main Theorem}\label{ss:main_theorem}
 

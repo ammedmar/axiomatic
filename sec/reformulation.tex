@@ -89,7 +89,13 @@ Therefore,
 \[
 \chains(\sigma_j)^{\ot 2} \triangle_i[n] = \big( \triangle_i \circ \chains(\sigma_j) \big)[n] = \triangle_i \big( \sigma_j \circ [n] \big) = \triangle_i(\sigma_j) = \triangle_i(0) = 0.
 \]
-which, together with the fact that codegeneracies and coface maps generate the simplex category, proves the following.
+Conversely, suppose that $\chains(\sigma_j)^{\ot 2} \triangle_i[n] = 0$ for all $i$, $n$ and $j$.
+Let $X$ be a simplicial set, $\alpha, \beta \in \cochains(X)$, and $s_j(z)$ a degenerate $n$-simplex of $X$.
+The map $\simplex^n \to X$ representing $s_j(z)$ factors as $\sigma_j \colon \simplex^n \to \simplex^{n-1}$ followed by the map representing $z$, also denoted by $z$, and, since $\alpha$ and $\beta$ vanish on degenerate simplices,
+\[
+(\alpha \cup_i \beta)\big(s_j(z)\big) = (\alpha \ot \beta) \, \chains(z)^{\ot 2} \chains(\sigma_j)^{\ot 2} \triangle_i[n] = 0.
+\]
+Since every degenerate simplex is of this form, the products preserve normalized cochains, which proves the following.
 
 \begin{lemma}\label{l:simplicial_from_semisimplicial}
 	A semi-simplicial \mbox{cup-$i$} construction $\triangle$ is simplicial if and only if $\chains(\sigma_j)^{\ot 2}\big(\triangle_i[n]\big) = 0$ for all $i,n\in\N$ and each codegeneracy map $\sigma_j \colon [n] \to [n-1]$.
@@ -181,7 +187,7 @@ For a chain $\zeta$ and a basis element $V \ot W$ of $\cP(\simplex^n)^{\ot 2}$ w
 	\ot
 	\underbrace{d_{W \setminus k} \overbrace{d_k[n]}^{y}}_{y^{(2)}}
 	\]
-	with $(y^{(1)} \smallsmile_i y^{(2)})[n] \neq 0$.
+	with $(y^{(1)} \smallsmile_i y^{(2)})[n] \neq 0$, where, in accordance with the simplicial identities, the elements of $V \setminus k$ and $W \setminus k$ greater than $k$ are understood to be decreased by one.
 	Conversely, if $y = d_U[n]$ with $U \neq \emptyset$ and $y^{(1)}, y^{(2)}$ are faces of $y$, then $y^{(1)} = d_V[n]$ and $y^{(2)} = d_W[n]$ with $U \subseteq V \cap W$, and, since the faces of $[n]$ are pairwise distinct, $(y^{(1)} \smallsmile_i y^{(2)})[n] = \coeff{\triangle_i[n]}{V \ot W}$.
 	This proves the claim about irreducibility.
 
