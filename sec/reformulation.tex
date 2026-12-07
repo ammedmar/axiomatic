@@ -182,5 +182,14 @@ For a chain $\zeta$ and a basis element $V \ot W$ of $\cP(\simplex^n)^{\ot 2}$ w
 	\underbrace{d_{W \setminus k} \overbrace{d_k[n]}^{y}}_{y^{(2)}}
 	\]
 	with $(y^{(1)} \smallsmile_i y^{(2)})[n] \neq 0$.
-	This proves the claim about irreducibility; the one involving freeness follows from direct inspection.
+	Conversely, if $y = d_U[n]$ with $U \neq \emptyset$ and $y^{(1)}, y^{(2)}$ are faces of $y$, then $y^{(1)} = d_V[n]$ and $y^{(2)} = d_W[n]$ with $U \subseteq V \cap W$, and, since the faces of $[n]$ are pairwise distinct, $(y^{(1)} \smallsmile_i y^{(2)})[n] = \coeff{\triangle_i[n]}{V \ot W}$.
+	This proves the claim about irreducibility.
+
+	For freeness, let $i \neq n$ and suppose that $V \ot W$ and $W \ot V$ are in $\Lambda(i,n)$.
+	For $x = d_V[n]$ and $x' = d_W[n]$ we have $\bars{x} + \bars{x'} = n+i$, so $x \smallsmile_i x'$ and $x' \smallsmile_i x$ have degree $-n$ and are therefore equal to $\coeff{\triangle_i[n]}{V \ot W}[n] = [n]$ and $\coeff{\triangle_i[n]}{W \ot V}[n] = [n]$.
+	Since $\bars{x} = \bars{x'} = i$ would force $i = n$, $\triangle$ is not free.
+	Conversely, assume the condition on $\Lambda$ and let $x, x'$ be simplices of $\simplex^n$ with $\bars{x} \neq i$ or $\bars{x'} \neq i$ and $x \smallsmile_i x' = x' \smallsmile_i x$.
+	By naturality, the values of these products on an $m$-simplex $z$ of $\simplex^n$ are $\coeff{\triangle_i[m]}{A \ot B}$ and $\coeff{\triangle_i[m]}{B \ot A}$, where $d_A[m]$ and $d_B[m]$ are the faces of $[m]$ sent by $z$ to $x$ and $x'$, and they are $0$ if no such faces exist.
+	If both coefficients were non-zero, then $i = m$, so $A = B = \emptyset$ by degree reasons and $x = x' = z$ would have dimension $i$.
+	Therefore $x \smallsmile_i x' = 0$.
 \end{proof}
