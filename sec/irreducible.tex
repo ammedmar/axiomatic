@@ -81,18 +81,18 @@ The irreducible subspace is not a subcomplex, and we now describe the largest su
 %		I \cap \bd^{-1}(I) \subseteq A.
 %	\end{equation}
 %	For the other,
-	let $\zeta = \sum_\Lambda V \ot W$ be in $I \cap \bd^{-1}(I)$, where $\Lambda$ is a set of distinct irreducible basis elements.
+	let $\zeta = \sum_\Gamma V \ot W$ be in $I \cap \bd^{-1}(I)$, where $\Gamma$ is a set of distinct irreducible basis elements.
 	The reducible part of the boundary of $\zeta$ is
 	\begin{equation}\label{eq:reducible_augmented_boundary}
 		\pired(\bd\zeta) =
-		\sum_\Lambda\left(
+		\sum_\Gamma\left(
 		\sum_{w \in W} w.V \ot W +
 		\sum_{v \in V} V \ot v.W
 		\right).
 	\end{equation}
-	As $V \ot W$ ranges over $\Lambda$, the terms of the first inner families are pairwise distinct, and so are those of the second, while a term of the first family agrees with one of the second precisely when the corresponding partitions differ by a \defn{basic move}: the transfer of a single element between the factors.
-	Hence \cref{eq:reducible_augmented_boundary} vanishes if and only if $\Lambda$ is closed under basic moves.
-	Since basic moves preserve unions and connect any two partitions of the same set, this occurs exactly when $\Lambda$ is a union of complete families of partitions, that is, when $\zeta \in A$.
+	As $V \ot W$ ranges over $\Gamma$, the terms of the first inner families are pairwise distinct, and so are those of the second, while a term of the first family agrees with one of the second precisely when the corresponding partitions differ by a \defn{basic move}: the transfer of a single element between the factors.
+	Hence \cref{eq:reducible_augmented_boundary} vanishes if and only if $\Gamma$ is closed under basic moves.
+	Since basic moves preserve unions and connect any two partitions of the same set, this occurs exactly when $\Gamma$ is a union of complete families of partitions, that is, when $\zeta \in A$.
 \end{proof}
 
 We will apply this result to chains in the ordinary complex.

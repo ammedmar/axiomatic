@@ -6,14 +6,14 @@ In this section we record the way the freeness axiom will be used: for a free co
 
 \begin{lemma}\label{l:freeness}
 	Let $\triangle$ be a free semi-simplicial \mbox{cup-$i$} construction and let $i, n \in \N$ with $i \neq n$.
-	Consider a set $\Lambda$ of basis elements of $\cP(\simplex^n)^{\ot 2}_{i+n}$, none of which is symmetric and no two of which are related by transposition.
+	Consider a set $\cB$ of basis elements of $\cP(\simplex^n)^{\ot 2}_{i+n}$, none of which is symmetric and no two of which are related by transposition.
 	If
 	\[
-	(1+T)\, \triangle_i[n] = (1+T) \sum_{b \in \Lambda} b,
+	(1+T)\, \triangle_i[n] = (1+T) \sum_{b \in \cB} b,
 	\]
-	then there is a function $\xi \colon \Lambda \to \set{0,1}$ such that
+	then there is a function $\xi \colon \cB \to \set{0,1}$ such that
 	\[
-	\triangle_i[n] = \sum_{b \in \Lambda} T^{\xi(b)}\, b.
+	\triangle_i[n] = \sum_{b \in \cB} T^{\xi(b)}\, b.
 	\]
 \end{lemma}
 
@@ -25,12 +25,12 @@ In this section we record the way the freeness axiom will be used: for a free co
 	\]
 	gives the following two implications:
 	if $\coeff{(1+T)\,\triangle_i[n]}{b} = 0$ then neither $b$ nor $Tb$ is a summand of $\triangle_i[n]$, whereas if $\coeff{(1+T)\,\triangle_i[n]}{b} = 1$ then exactly one of them is.
-	By hypothesis, $\coeff{(1+T)\,\triangle_i[n]}{b} = 1$ if and only if $b \in \set{c,\, T c}$ for a necessarily unique $c \in \Lambda$.
-	Therefore, for each $c \in \Lambda$ exactly one of $c$ and $T c$ is a summand of $\triangle_i[n]$, and $\triangle_i[n]$ has no other summands.
+	By hypothesis, $\coeff{(1+T)\,\triangle_i[n]}{b} = 1$ if and only if $b \in \set{c,\, T c}$ for a necessarily unique $c \in \cB$.
+	Therefore, for each $c \in \cB$ exactly one of $c$ and $T c$ is a summand of $\triangle_i[n]$, and $\triangle_i[n]$ has no other summands.
 	Defining $\xi(c) \in \set{0,1}$ accordingly establishes the claim.
 \end{proof}
 
-Taking $\Lambda = \emptyset$ gives the first corollary below.
+Taking $\cB = \emptyset$ gives the first corollary below.
 For the second, notice that the basis elements $U^0 \ot U^1$ with $U \in \P^n_{n-i}$ satisfy the hypotheses of \cref{l:freeness}: they are parameterized by $U = U^0 \union U^1$; none is symmetric, since $U^0 = U^1$ forces $U = \emptyset$, which is excluded by $i \neq n$; and no two of them are related by transposition, since $U^0 \ot U^1 = U'^1 \ot U'^0$ forces $U = U'$ and hence $U = \emptyset$.
 
 \begin{corollary}\label{c:free_zero}
