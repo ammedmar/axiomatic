@@ -5,10 +5,11 @@
 In this section we show that the axioms of our main theorem are independent: for each of them we exhibit a semi-simplicial \mbox{cup-$i$} construction satisfying the other two that is not isomorphic to the canonical one.
 All examples are in fact simplicial.
 Throughout this section we use the description of semi-simplicial \mbox{cup-$i$} constructions given in \cref{ss:axioms_revisited}.
+An isomorphism of \mbox{cup-$i$} constructions replaces each $\triangle_i$ by either $\triangle_i$ or $T\triangle_i$ so, by \cref{l:dual_axioms}, it preserves being zero, irreducibility, and freeness.
 
 \subsection{Removing non-zero}
 
-The zero \mbox{cup-$i$} construction satisfies the irreducibility and freeness axioms vacuously, and it is not isomorphic to the canonical construction since an isomorphism of \mbox{cup-$i$} constructions preserves the property of being zero.
+The zero \mbox{cup-$i$} construction satisfies the irreducibility and freeness axioms vacuously, and it is not isomorphic to the canonical construction.
 Therefore, the non-zero axiom cannot be removed from our main theorem.
 
 \subsection{Removing free}\label{ss:non_free}
@@ -29,7 +30,6 @@ It is non-zero; indeed, by \cref{ss:canonical_special_cases}, for any $n > 0$
 \]
 It is irreducible since the canonical construction is (\cref{t:existence}) and transposition preserves the irreducibility of basis elements.
 It is not free; for example, both $\set{1} \ot \emptyset$ and $\emptyset \ot \set{1}$ are summands of $(1+T)\canonical_0[1]$.
-Finally, an isomorphism of \mbox{cup-$i$} constructions replaces each $\triangle_i$ by either $\triangle_i$ or $T\triangle_i$, so it preserves freeness.
 Since the canonical construction is free and $(1+T)\canonical$ is not, they are not isomorphic.
 Therefore, the freeness axiom cannot be removed from our main theorem.
 
@@ -149,5 +149,5 @@ It is also a simplicial \mbox{cup-$i$} construction.
 By \cref{l:simplicial_from_semisimplicial}, we need each modified component to be annihilated by $\cP(\sigma_j)^{\ot 2}$ for every codegeneracy $\sigma_j$.
 For $T\canonical_{i_0}[n_0]$ and $\bd\canonical_{i_0}[n_0]$ this holds because $\canonical$ is simplicial and $\cP(\sigma_j)^{\ot 2}$ commutes with $T$ and $\bd$.
 For $\canonical_{i_0}\bd\,[n_0{+}1] = \sum_{m} \cP(\delta_m)^{\ot 2}\, \canonical_{i_0}[n_0]$ it follows from the cosimplicial identities: the summands with $m \notin \set{j, j{+}1}$ are annihilated because $\canonical$ is simplicial, whereas the two summands with $m \in \set{j, j{+}1}$ are equal and cancel since $\sigma_j \delta_j = \sigma_j \delta_{j+1} = \id$.
-Since transposition preserves the irreducibility of basis elements, an isomorphism of \mbox{cup-$i$} constructions preserves irreducibility; the canonical construction is irreducible and $\widetilde\triangle$ is not, so they are not isomorphic.
+Since the canonical construction is irreducible and $\widetilde\triangle$ is not, they are not isomorphic.
 Therefore, the irreducibility axiom cannot be removed from our main theorem.
