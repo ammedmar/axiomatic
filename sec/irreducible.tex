@@ -155,7 +155,7 @@ The following theorem is not used in this paper but it is included to clarify th
 	\[
 	\coeff{\triangle_i[n]}{X \setminus k \ot Y} + \coeff{\triangle_i[n]}{X \ot Y \setminus k}.
 	\]
-	For the right-hand side, notice that $\cP(\delta_m)^{\ot 2}(A \ot B) = X \ot Y$ forces $m = k$, and that $\cP(\delta_k)$ defines a bijection from the subsets of $\set{0,\dots,n-1}$ to the subsets of $\set{0,\dots,n}$ containing $k$, with inverse $S \mapsto \sigma_k(S \setminus k)$, where $\sigma_k$ is the elementwise relabeling of \cref{eq:codegeneracies}.
+	For the right-hand side, notice that $\cP(\delta_m)^{\ot 2}(A \ot B) = X \ot Y$ forces $m = k$, and that $\cP(\delta_k)$ defines a bijection from the subsets of $\set{0,\dots,n-1}$ to the subsets of $\set{0,\dots,n}$ containing $k$, with inverse $S \mapsto \sigma_k(S \setminus k)$; here, for $k \in \set{0,\dots,n}$ and $S \subseteq \set{0,\dots,n} \setminus \set{k}$, we write $\sigma_k(S) = \set{s \in S \mid s < k} \union \set{s-1 \mid s \in S,\ s > k}$, which for $k < n$ is the elementwise relabeling of \cref{eq:codegeneracies}.
 	Therefore, \cref{eq:reducible_part} is equivalent to the identity
 	\begin{equation}\label{eq:coefficient_comparison}
 		\coeff{\triangle_i[n]}{X \setminus k \ot Y} + \coeff{\triangle_i[n]}{X \ot Y \setminus k} =
