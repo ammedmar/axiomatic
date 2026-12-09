@@ -1,9 +1,8 @@
 \section{Irreducibility}\label{s:irreducible}
 
 In this section, we study the irreducibility condition.
-It will be convenient to work in the \defn{augmented simplex category}, which contains an additional object \([-1] = \emptyset\) and a unique morphism from it to every \([n]\).
-The natural equivalence between $\cP$ and $\chains$ of \cref{st:chains_functor_equivalence} extends to this category; we denote the extended functors by $\widehat{\cP}$ and $\widehat\chains$, respectively.
-For every $n$, the only additional basis element of $\widehat{\cP}(\simplex^n)$ is the full subset $\set{0,\dots,n}$ in degree $-1$.
+It will be convenient to work with augmented complexes.
+For every $n$, let $\widehat{\cP}(\simplex^n)$ be the complex obtained from $\cP(\simplex^n)$ by adding the full subset $\set{0,\dots,n}$ in degree $-1$, with boundary given by the formula of \cref{ss:equivalence_of_functors} also in degree $0$; under \cref{st:chains_functor_equivalence} it corresponds to the augmented chains of $\simplex^n$.
 We freely identify the underlying graded vector spaces of $\widehat{\cP}(\simplex^n)$ and $\cP(\simplex^n)$ in non-negative degrees.
 
 The main results of this section are an explicit description, in terms of a Hopf algebra structure carried by $\widehat{\cP}(\simplex^n)$, of the largest subcomplex of irreducible chains, and a proof that irreducibility together with semi-simpliciality implies simpliciality.
