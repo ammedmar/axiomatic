@@ -67,8 +67,7 @@ We will do so in three stages \(i \geq n\), \(i = n - 1\), and \(i \leq n-2\).
 \subsection{($i = n-1$)}\label{ss:i_equals_n_minus_1}
 
 \begin{proof}
-	We will proceed by induction on $n$.
-	For $n = 0$, we have that $\triangle_{-1}[0] = 0$ which trivially agrees with both $\canonical_{-1}[0]$ and $T\canonical_{-1}[0]$.
+	We will proceed by induction on $n \geq 1$, using the conventions $\triangle_{-1} = \canonical_{-1} = 0$.
 	Using the $i \geq n$ case (\cref{ss:i_geq_n}) we have
 	\begin{align*}
 		(1+T)\triangle_{n-1}[n] &=
@@ -128,14 +127,15 @@ We will do so in three stages \(i \geq n\), \(i = n - 1\), and \(i \leq n-2\).
 	\sum_{\ \bar{u} \neq u} \zeta_{\set{u} \union \set{\bar u}},
 	\]
 	in which the partition chain of a two element set $\set{u, \bar u}$ appears twice, and hence cancels, if $\xi\set{u} = \xi\set{\bar u} = 1$, and appears exactly once if $\xi\set{u} \neq \xi\set{\bar u}$.
+	This is the boundary in the augmented complex; the boundary in $\cP(\simplex^n)^{\ot 2}$ is obtained by discarding the terms having the full subset as a factor, which only affects the case $n = 1$, where the image of $\zeta_{\set{0,1}}$ is $\set{0} \ot \set{1} + \set{1} \ot \set{0} \neq 0$.
 	Arguing by contradiction, let us assume the existence of $u$ and $\bar{u}$ with $\xi\set{u} = 1$ and $\xi\set{\bar u} = 0$.
 	Then, the partition chain $\zeta_{\set{u, \bar u}}$ survives in the sum above and, since partition chains of distinct sets share no basis elements, \cref{eq:bd_triangle} is violated, a contradiction.
 	Therefore, either $\triangle_{n-1}[n] = \canonical_{n-1}[n]$ or $\triangle_{n-1}[n] = T\canonical_{n-1}[n]$.
 \end{proof}
 
 \begin{remark*}\label{r:freeness_usage}
-	The proof above uses freeness only through its dependence on \cref{ss:i_geq_n} and a single application of \cref{c:free_xi}, and the latter can be justified using irreducibility instead:
-	in the relevant degree, the intersection of $\ker(1+T)$ with the subspace of irreducible chains is spanned by the partition chains $\zeta_{\set{u}}$, and adding these to $\triangle_{n-1}[n]$ only modifies the function $\xi$.
+	The proof above uses freeness only through its dependence on \cref{ss:i_geq_n} and a single application of \cref{c:free_xi}, and the latter requires neither freeness nor irreducibility:
+	in degree $2n-1$ every basis element is irreducible and none is symmetric, so $\ker(1+T)$ is spanned by the partition chains $\zeta_{\set{u}}$, and adding these to $\triangle_{n-1}[n]$ only modifies the function $\xi$.
 	The dependence on \cref{ss:i_geq_n} is, however, essential: the non-free construction $(1+T)\canonical$ of \cref{ss:non_free} is non-zero and irreducible, yet $(1+T)\canonical_n[n] = 0$ for every $n \in \N$.
 \end{remark*}
 
@@ -182,5 +182,6 @@ We will do so in three stages \(i \geq n\), \(i = n - 1\), and \(i \leq n-2\).
 	Therefore $\delta = 0$, that is, $\triangle_i[n] = T^{\varepsilon_i}\canonical_i[n]$, completing the induction.
 
 	Finally, by the description of the automorphisms of $W$ given in \cref{s:statement}, the assignment $e_i \mapsto T^{\varepsilon_i} e_i$ defines an automorphism $\phi$ of $W$, inducing an isomorphism between the \mbox{cup-$i$} constructions $\triangle$ and $\canonical$.
+	The canonical construction satisfies the axioms by \cref{t:existence}, and $\triangle$ is simplicial by \cref{l:simplicial_from_semisimplicial}, since $\canonical$ is simplicial and $\cP(\sigma_j)^{\ot 2}$ commutes with $T$.
 	This completes the proof of the main theorem.
 \end{proof}

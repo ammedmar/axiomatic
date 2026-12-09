@@ -1,4 +1,6 @@
-\section{Existence}
+% !TEX root = ../axiomatic.tex
+
+\section{Existence}\label{s:existence}
 
 Using the reformulation established in the previous section, we present a simplicial cup-\(i\) construction satisfying all our axioms.
 It plays a central role in the proof of our main theorem in \cref{s:proof}, and in \cref{ss:original} we prove that it coincides with Steenrod's original construction.
@@ -6,7 +8,7 @@ This construction appeared first in \cite{medina2025fast_sq} and was used in \ci
 
 \subsection{Canonical construction}
 
-For any $U \in \rP^n_{n-i}$ the \defn{index function} of $U$ is given by
+For any $U = \set{u_1 < \dots < u_{n-i}} \in \rP^n_{n-i}$ the \defn{index function} of $U$ is given by
 \[
 \begin{split}
 	\ind_U \colon U &\to \F \\
@@ -36,7 +38,7 @@ By \cite[Theorem~10]{medina2025fast_sq}, these elements define a semi-simplicial
 	\end{equation}
 	If $j \notin U$ or $j+1 \notin U$ either $\cP(\sigma_j)(U^0) = 0$ or $\cP(\sigma_j)(U^1) = 0$, so Identity \eqref{eq:checking_simplicial} holds.
 	Let us assume $j,j+1 \in U$.
-	Since $\ind_U(j) = \ind_U(j+1)$ then either $j,j+1 \in U^0$ or $j,j+1 \in U^1$.
+	Since $j$ and $j+1$ are consecutive elements of $U$, we have $\ind_U(j) = \ind_U(j+1)$, so either $j,j+1 \in U^0$ or $j,j+1 \in U^1$.
 	In both cases we also have \eqref{eq:checking_simplicial}.
 \end{proof}
 

@@ -33,22 +33,24 @@ Unpacking this structure we have the following defining identity for any $i \in 
 \bd (\alpha \cup_{i} \beta) + (\bd\alpha) \cup_{i} \beta + \alpha \cup_{i} (\bd\beta)
 \]
 with the convention $\alpha \cup_{-1} \beta = 0$.
-By setting $i = 0$ we see that $\cup_0$ is compatible with the differential.
-The identity obtained by setting $i = 1$ implies that the product induced by $\cup_0$ in the homology of $A$ is commutative, with $\cup_1$ enforcing this relation at the chain level.
-The degree 1 product need not itself be commutative, but its failure to be so is controlled by a homotopy defined by $\cup_2$, and so on.
+For $i = 0$ it states that $\cup_0$ is a chain map, and for $i > 0$ that $\cup_i$ is a chain homotopy between $\cup_{i-1}$ and its transpose; in particular, $\cup_0$ induces a commutative product in the homology of $A$.
 
-An \defn{isomorphism} of \mbox{cup-$i$} product structures on $A$, or simply a \defn{cup-$i$ isomorphism}, is an automorphism $\phi$ of $W$ making the following diagram commute:
+An \defn{isomorphism} of \mbox{cup-$i$} product structures on $A$, or simply a \defn{cup-$i$ isomorphism}, from $\mu$ to $\mu'$ is an automorphism $\phi$ of $W$ making the following diagram commute:
 \begin{center}
 	\begin{tikzcd}[column sep=5, row sep=15]
-		W \displaytensor_{\F[\Sym_2]} A^{\ot 2} \arrow[dr, in=180, out=-90] \arrow[rr, "\phi \, \ot \, \id \, "] & &
-		W \displaytensor_{\F[\Sym_2]} A^{\ot 2}. \arrow[dl, in=0, out=-90] \\
+		W \displaytensor_{\F[\Sym_2]} A^{\ot 2} \arrow[dr, in=180, out=-90, "\mu"'] \arrow[rr, "\phi \, \ot \, \id \, "] & &
+		W \displaytensor_{\F[\Sym_2]} A^{\ot 2}. \arrow[dl, in=0, out=-90, "\mu'"] \\
 		& A &
 	\end{tikzcd}
 \end{center}
 
 A \defn{(semi-)simplicial \mbox{cup-$i$} construction} is a \mbox{cup-$i$} product structure on $\cochains(X)$ for every (semi-)simplicial set $X$ that is natural with respect to (semi-)simplicial maps.
-Similarly, an \defn{isomorphism} of (semi-)simplicial \mbox{cup-$i$} constructions is a natural family of cup-$i$ isomorphisms for each such $X$.
-Notice that a simplicial \mbox{cup-$i$} construction is a semi-simplicial one satisfying additional constraints, i.e., compatibility with degeneracy maps.
+By naturality, such a construction is completely determined by its values on the standard (semi-)simplicial simplices $\simplex^n$ (see \cref{ss:naturality}).
+
+Similarly, an \defn{isomorphism} of (semi-)simplicial \mbox{cup-$i$} constructions is a single automorphism $\phi$ of $W$ that is a cup-$i$ isomorphism for every such $X$.
+
+Notice that a simplicial \mbox{cup-$i$} construction is a semi-simplicial one satisfying additional constraints, i.e., compatibility with degeneracy maps (\cref{l:simplicial_from_semisimplicial}).
+%Explicitly, we say that a semi-simplicial \mbox{cup-$i$} construction \defn{is simplicial} if, for every simplicial set $X$, its products on the cochains of the underlying semi-simplicial set preserve the subcomplex $\cochains(X)$ of normalized cochains, i.e., of those vanishing on degenerate simplices; a criterion in terms of codegeneracy maps is given in \cref{l:simplicial_from_semisimplicial}.
 
 \subsection{Axioms}
 
@@ -60,24 +62,17 @@ W \ot_{\F[\Sym_2]} \cochains(X)^{\ot 2} \to \cochains(X)
 \]
 to every (semi-)simplicial set $X$.
 Any other construction is said to be \defn{non-zero}.
+By naturality, a construction is non-zero if and only if it is non-zero on $\cochains(\simplex^n)$ for some $n \in \N$.
 
-%We discard the zero simplicial \mbox{cup-$i$} construction explicitly via the third axiom.
-%We now introduce the last two axioms.
-
-%A simplicial \mbox{cup-$i$} construction is \defn{non-zero} if
-%\[
-%\boxed{x \cup_0 x \neq 0}
-%\]
-%for a $0$-simplex $x$.
-
-Let $X$ be a semi-simplicial set.
 Below we identify simplices with their associated chain and cochain basis elements.
-A semi-simplicial \mbox{cup-$i$} construction is said to be \defn{irreducible} if for any simplex $x$ in $X$
+For an $n$-simplex $x$ and $U = \{u_1 < \dots < u_r\} \subseteq \{0, \dots, n\}$ we write $d_U(x) = d_{u_1} \dotsm d_{u_r}(x)$, with $d_\emptyset(x) = x$, and say that a simplex $y$ is a (proper) \defn{face} of $x$ if $y = d_U(x)$ for some (non-empty) $U$.
+We denote by $\simplex^n$ the standard semi-simplicial $n$-simplex and by $[n]$ its top-dimensional simplex.
+A semi-simplicial \mbox{cup-$i$} construction is said to be \defn{irreducible} if for every $i, n \in \N$
 \[
-\boxed{\Big( y^{(1)} \cup_{i} y^{(2)} \Big)(x) = 0}
+\boxed{\Big( y^{(1)} \cup_{i} y^{(2)} \Big)\big([n]\big) = 0}
 \]
-whenever $y$ is a proper face of $x$ and $y^{(1)}$ and $y^{(2)}$ are faces of $y$.
-It is \defn{free} if for any two simplices $x$ and $x'$ in $X$
+whenever $y$ is a proper face of $[n]$ and $y^{(1)}$ and $y^{(2)}$ are faces of $y$.
+It is \defn{free} if for every $i, n \in \N$ and any two simplices $x$ and $x'$ in $\simplex^n$
 \[
 \boxed{x \cup_{i} x' = x' \cup_{i} x} \
 \Longrightarrow \
@@ -85,45 +80,17 @@ It is \defn{free} if for any two simplices $x$ and $x'$ in $X$
 \]
 whenever $\bars{x} \neq i$ or $\bars{x'} \neq i$.
 
+\begin{remark*}
+	Irreducibility and freeness are stated on the standard simplices only because on general simplicial sets the corresponding conditions can fail even for the Alexander--Whitney product.
+	For example, let $X$ have a single vertex, a single edge $e$, and a $2$-simplex $x$ with $d_0(x) = d_1(x) = d_2(x) = e$.
+	The Alexander--Whitney product gives
+	\[
+	(e \cup_0 e)(x) = e(d_2 x) \cdot e(d_0 x) = 1.
+	\]
+	Hence irreducibility fails on $X$, since $e$ is a proper face of $x$, and so does freeness, since $e \cup_0 e$ is non-zero although $\bars{e} = 1 \neq 0$.
+\end{remark*}
+
 \subsection{Main Theorem}\label{ss:main_theorem}
 
 \textit{There is up to isomorphism only one non-zero, irreducible and free semi-simplicial \mbox{cup-$i$} construction.
 Furthermore, it is simplicial.}
-
-%\medskip
-%In fact, we prove in \cref{t:irreducible_implies_simplicial} that every irreducible semi-simplicial \mbox{cup-$i$} construction is simplicial.
-%In \cref{s:others,s:operads} we will show that all semi-simplicial \mbox{cup-$i$} constructions defined in the literature represent the same isomorphism class.
-%Additionally, in \cref{s:examples} we show that the axioms of the main theorem are independent.
-
-%\subsection{Canonical cup-\textit{i} construction}\label{ss:canonical}
-%
-%To prove our main result we will use the \mbox{cup-$i$} construction introduced in \cite{medina2025fast_sq}.
-%Before we recall its definition, let us introduce the following notation:
-%For any $n$-simplex $x$ and set $U = \{u_1 < \dots < u_r\} \subseteq \set[big]{0,\dots,n}$ we write $d_U(x)$ for the composition of face maps $d_{u_1}\!\! \dotsm d_{u_r}(x)$ with $d_{\emptyset}(x) = x$.
-%
-%Let $X$ be a semi-simplicial set, $x$ an $n$-simplex of $X$, and $\alpha, \beta$ two cochains in $\cochains(X)$, then, by definition,
-%\[
-%(\alpha \cup_i \beta)(x) =
-%\begin{cases}
-%	(\alpha \ot \beta) \sum d_{U^0}(x) \ot d_{U^1}(x) &
-%	\text{if } i \in \{0, \dots, n\}, \\
-%	\hfil 0 &
-%	\text{otherwise},
-%\end{cases}
-%\]
-%where the sum is taken over all $U = \{u_1 < \dots < u_{n-i}\} \subseteq \{0, \dots, n\}$ and
-%\[
-%U^0 = \{u_j \in U \mid u_j + j \equiv 0 \text{ mod } 2\}, \qquad
-%U^1 = \{u_j \in U \mid u_j + j \equiv 1 \text{ mod } 2\}.
-%\]
-%As an example we mention that, if $i = 0$, the above formula gives
-%\[
-%(\alpha \cup_0 \beta)(x) =
-%\sum_{j=0}^n \alpha \big(d_{j+1} \dots d_{n}(x)\big) \cdot \beta \big(d_{0} \dots d_{j-1}(x)\big),
-%\]
-%the well-known Alexander--Whitney product.
-%
-%The fact that these formulas define a semi-simplicial \mbox{cup-$i$} construction is proved in \cite{medina2025fast_sq}.
-%They also underlie the algorithm for persistent Steenrod invariants introduced in \cite{medina2022per_st} and implemented in \texttt{steenroder}.
-%We call this the \defn{canonical \mbox{cup-$i$} construction}.
-%% and prove in \cref{t:steenrod cup-i} that it agrees with Steenrod's original construction.
